@@ -204,7 +204,7 @@ const TEXT = {
   "n3": "Учёба",
   "n5": "Профессиональные источники",
   "n6": "Контакты",
-  "cv": "Открыть резюме (PDF, на английском)",
+  "cv": "Открыть резюме (PDF)",
   "totop": "Наверх",
   "seek2": "Сейчас ищу место практики с 15 февраля по 9 мая 2027 года, всего 480 часов.",
   "k63": "Я учусь в Раквереском профессиональном училище на младшего специалиста по IT-системам. Собираю и чиню компьютеры, делаю сетевые кабели и настраиваю серверы.",
@@ -263,7 +263,7 @@ function setLang(lang, keep) {
   all('[data-ta]').forEach((el) => { if (t[el.dataset.ta] !== undefined) el.alt = t[el.dataset.ta]; });
   all('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   all('[data-t=note]').forEach((el) => { el.hidden = !t.note; });
-  all('.cvlink').forEach((a) => { a.href = lang === 'et' ? 'cv.pdf' : 'cv-en.pdf'; }); // EN ja RU saavad ingliskeelse CV
+  all('.cvlink').forEach((a) => { a.href = { et: 'cv.pdf', en: 'cv-en.pdf', ru: 'cv-ru.pdf' }[lang]; }); // iga keel saab oma CV
   setTheme(root.dataset.theme);
   if (keep) save('keel', lang);
 }
