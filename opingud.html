@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="et" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Õpingud – Rasmus Annuk</title>
+<meta name="description" content="Rasmus Annuki portfoolio. IT-süsteemide nooremspetsialisti õpilane Rakvere Ametikoolis.">
+<meta name="color-scheme" content="dark light">
+<script>
+  // Teema pannakse paika enne lehe joonistamist, et leht ei vilguks. Vaikimisi tume.
+  try { if (localStorage.getItem('teema') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body data-page="n3">
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="Rasmus Annuk">RA</a>
+    <nav class="nav"><a href="index.html" data-t="n0">Avaleht</a><a href="oskused.html" data-t="n1">Oskused</a><a href="projektid.html" data-t="n2">Projektid</a><a href="opingud.html" aria-current="page" data-t="n3">Õpingud</a><a href="allikad.html" data-t="n5">Erialased allikad</a><a href="kontakt.html" data-t="n6">Kontakt</a></nav>
+    <div class="langs" role="group" aria-label="Keel / Language / Язык">
+      <button type="button" data-lang="et" lang="et" aria-label="Eesti keel" aria-pressed="true">ET</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+    </div>
+    <button type="button" class="theme" id="theme">Hele</button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap"><header class="page-head"><h1 data-t="n3">Õpingud</h1><p data-t="k73">Koolid, kus olen õppinud.</p></header>
+    <section class="section first"><ol class="tl">
+      <li class="card study"><span class="when" data-t="k74">2025 – praegu</span><div><h3 data-t="k75">Rakvere Ametikool</h3><p data-t="k76">IT-süsteemide nooremspetsialist, EQF tase 4. Praegu õpin teisel kursusel.</p></div></li>
+      <li class="card study"><span class="when">2016 – 2025</span><div><h3>Rakvere Reaalkool</h3><p data-t="k77">Põhiharidus</p></div></li>
+    </ol></section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Rasmus Annuk, 2026 · <a href="mailto:rasmus.annuk@gmail.com">rasmus.annuk@gmail.com</a> · <a href="mailto:rasmus.annuk@rak.ee">rasmus.annuk@rak.ee</a></span>
+    <a href="#" data-t="totop">Tagasi üles</a>
+  </div>
+</footer>
+</body>
+</html>

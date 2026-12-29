@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="et" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Rasmus Annuk</title>
+<meta name="description" content="Rasmus Annuki portfoolio. IT-süsteemide nooremspetsialisti õpilane Rakvere Ametikoolis.">
+<meta name="color-scheme" content="dark light">
+<script>
+  // Teema pannakse paika enne lehe joonistamist, et leht ei vilguks. Vaikimisi tume.
+  try { if (localStorage.getItem('teema') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body data-page="n6">
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="Rasmus Annuk">RA</a>
+    <nav class="nav"><a href="index.html" data-t="n0">Avaleht</a><a href="oskused.html" data-t="n1">Oskused</a><a href="projektid.html" data-t="n2">Projektid</a><a href="opingud.html" data-t="n3">Õpingud</a><a href="allikad.html" data-t="n5">Erialased allikad</a><a href="kontakt.html" aria-current="page" data-t="n6">Kontakt</a></nav>
+    <div class="langs" role="group" aria-label="Keel / Language / Язык">
+      <button type="button" data-lang="et" lang="et" aria-label="Eesti keel" aria-pressed="true">ET</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+    </div>
+    <button type="button" class="theme" id="theme">Hele</button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap"><header class="page-head"><h1 data-t="n6">Kontakt</h1><p data-t="k79">Kõige kiirem on kirjutada mulle e-postiga.</p></header>
+    <section class="section first">
+      <dl class="contact">
+        <div class="card"><dt data-t="k80">E-post</dt><dd><a href="mailto:rasmus.annuk@gmail.com">rasmus.annuk@gmail.com</a></dd></div>
+        <div class="card"><dt data-t="k81">Kooli e-post</dt><dd><a href="mailto:rasmus.annuk@rak.ee">rasmus.annuk@rak.ee</a></dd></div>
+        <div class="card"><dt>GitHub</dt><dd><a href="https://github.com/rasmusannuk" target="_blank" rel="noopener">github.com/rasmusannuk</a></dd></div>
+        <div class="card"><dt data-t="k82">Asukoht</dt><dd data-t="k83">Rakvere, Eesti</dd></div>
+      </dl>
+      <p class="note" data-t="note" hidden></p>
+      <div class="actions"><a class="btn main cvlink" href="cv.pdf" target="_blank" rel="noopener" data-t="cv">Ava minu CV (PDF)</a></div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Rasmus Annuk, 2026 · <a href="mailto:rasmus.annuk@gmail.com">rasmus.annuk@gmail.com</a> · <a href="mailto:rasmus.annuk@rak.ee">rasmus.annuk@rak.ee</a></span>
+    <a href="#" data-t="totop">Tagasi üles</a>
+  </div>
+</footer>
+</body>
+</html>

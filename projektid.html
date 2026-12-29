@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="et" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projektid – Rasmus Annuk</title>
+<meta name="description" content="Rasmus Annuki portfoolio. IT-süsteemide nooremspetsialisti õpilane Rakvere Ametikoolis.">
+<meta name="color-scheme" content="dark light">
+<script>
+  // Teema pannakse paika enne lehe joonistamist, et leht ei vilguks. Vaikimisi tume.
+  try { if (localStorage.getItem('teema') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body data-page="n2">
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="Rasmus Annuk">RA</a>
+    <nav class="nav"><a href="index.html" data-t="n0">Avaleht</a><a href="oskused.html" data-t="n1">Oskused</a><a href="projektid.html" aria-current="page" data-t="n2">Projektid</a><a href="opingud.html" data-t="n3">Õpingud</a><a href="allikad.html" data-t="n5">Erialased allikad</a><a href="kontakt.html" data-t="n6">Kontakt</a></nav>
+    <div class="langs" role="group" aria-label="Keel / Language / Язык">
+      <button type="button" data-lang="et" lang="et" aria-label="Eesti keel" aria-pressed="true">ET</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+    </div>
+    <button type="button" class="theme" id="theme">Hele</button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap"><header class="page-head"><h1 data-t="n2">Projektid</h1><p data-t="k72">Koolis ja kodus tehtud tööd.</p></header>
+    <section class="section first"><div class="plist">
+      <article class="card project">
+        <span class="kind" data-t="kindS">Kooliprojekt</span>
+        <h3 data-t="k23">Labori võrk ja domeen</h3>
+        <p class="lead-p" data-t="k24">Tegin Hyper-V peale väikese võrgu, kus on oma domeen ja kõik masinad näevad üksteist.</p>
+        <h4 data-t="did">Mida tegin</h4>
+        <ul class="steps"><li data-t="k25">Windows Serverile panin DHCP rolli ja tegin scope&#x27;i.</li><li data-t="k26">Ubuntu serverile panin Samba AD/DC ja tegin domeeni rasmus.labor.</li><li data-t="k27">Ühendasin domeeniga TrueNASi, Windows 11, Ubuntu Desktopi ja Zabbixi.</li><li data-t="k28">Zabbixis lisasin kõik masinad ja seadistasin SNMP.</li></ul>
+        <p class="hard" data-t="k29">Kõige raskem oli Samba osa, sest kui üks asi oli valesti, siis ei töötanud ka teised. Esimesel korral panin domeeni nimed valesti ja pidin selle uuesti tegema. DNS tegi ka segadust, kuni panin DHCP-s DNS serveriks Samba serveri.</p>
+        <p class="result" data-t="k30">Tulemus: kõik masinad on domeenis ja Zabbixis rohelised. Sain aru, kuidas domeen, DNS ja DHCP koos töötavad.</p>
+        <ul class="chips"><li>Windows Server</li><li>DHCP</li><li>Samba AD/DC</li><li>TrueNAS</li><li>Zabbix</li><li>SNMP</li><li>Hyper-V</li></ul>
+        <div class="shots"><figure class="wide"><a href="labor-zabbix.png" target="_blank" rel="noopener"><img src="labor-zabbix.png" width="1560" height="226" loading="lazy" style="max-width:1560px" alt="Zabbixis on kõik kuus masinat rohelise SNMP märgiga" data-ta="img_labor_zabbix"></a><figcaption data-t="img_labor_zabbix">Zabbixis on kõik kuus masinat rohelise SNMP märgiga</figcaption></figure><figure><a href="labor-klist.png" target="_blank" rel="noopener"><img src="labor-klist.png" width="717" height="128" loading="lazy" style="max-width:717px" alt="klist näitab Kerberose piletit domeenist RASMUS.LABOR" data-ta="img_labor_klist"></a><figcaption data-t="img_labor_klist">klist näitab Kerberose piletit domeenist RASMUS.LABOR</figcaption></figure></div>
+      </article>
+      <article class="card project">
+        <span class="kind" data-t="kindS">Kooliprojekt</span>
+        <h3 data-t="k31">TrueNAS failiserver</h3>
+        <p class="lead-p" data-t="k32">Panin Hyper-V peale TrueNASi ja tegin sellest võrgus jagatud kausta.</p>
+        <h4 data-t="did">Mida tegin</h4>
+        <ul class="steps"><li data-t="k33">Tegin virtuaalmasina ja paigaldasin TrueNASi.</li><li data-t="k34">Panin võrguseaded ja ühendasin TrueNASi labori domeeniga.</li><li data-t="k35">Lisasin uue virtuaalse kõvaketta ja tegin sellest andmehoidla.</li><li data-t="k36">Tegin SMB jagamise ja andsin õigused domeeni grupile ja õpetaja kasutajale.</li></ul>
+        
+        <p class="result" data-t="k37">Tulemus: Windowsi arvutist sai jagatud kausta faile salvestada. Õppisin virtuaalseid kõvakettaid lisama, andmehoidlat tegema ja kasutajaõigusi seadistama.</p>
+        <ul class="chips"><li>TrueNAS</li><li>SMB</li><li>Active Directory</li><li>Hyper-V</li></ul>
+        <div class="shots"><figure><a href="truenas.png" target="_blank" rel="noopener"><img src="truenas.png" width="1037" height="649" loading="lazy" style="max-width:1037px" alt="Andmekogumi backup loomine SMB jagamisega" data-ta="img_truenas"></a><figcaption data-t="img_truenas">Andmekogumi backup loomine SMB jagamisega</figcaption></figure></div>
+      </article>
+      <article class="card project">
+        <span class="kind" data-t="kindS">Kooliprojekt</span>
+        <h3 data-t="k38">Zabbixi monitooring</h3>
+        <p class="lead-p" data-t="k39">Panin Ubuntu Serverile Zabbix 7.0, et jälgida teisi arvuteid.</p>
+        <h4 data-t="did">Mida tegin</h4>
+        <ul class="steps"><li data-t="k40">Tegin Hyper-V-s Ubuntu Serveri ja panin sellele staatilise IP.</li><li data-t="k41">Paigaldasin Zabbixi, MySQL andmebaasi ja veebilehe.</li><li data-t="k42">Windows 11 masinas lülitasin sisse SNMP ja tegin tulemüüri reegli.</li><li data-t="k43">Lisasin arvutid Zabbixisse.</li></ul>
+        <p class="hard" data-t="k44">Probleem: tuli error 2002, sest MySQL polnud veel paigaldatud. Panin MySQL-i peale ja siis töötas.</p>
+        <p class="result" data-t="k45">Tulemus: Zabbix näitab teiste arvutite andmeid.</p>
+        <ul class="chips"><li>Ubuntu Server</li><li>Zabbix 7.0</li><li>MySQL</li><li>SNMP</li><li>Hyper-V</li></ul>
+        <div class="shots"><figure><a href="zabbix.png" target="_blank" rel="noopener"><img src="zabbix.png" width="910" height="564" loading="lazy" style="max-width:910px" alt="Zabbixi veebiliides on edukalt paigaldatud" data-ta="img_zabbix"></a><figcaption data-t="img_zabbix">Zabbixi veebiliides on edukalt paigaldatud</figcaption></figure></div>
+      </article>
+    </div>
+    <div class="grid3">
+        <article class="card work"><span class="kind" data-t="kind15">Isiklik projekt</span><h3 data-t="k46">Ise ehitatud arvuti</h3><p data-t="k47">Panin arvuti ise osadest kokku.</p></article>
+        <article class="card work"><span class="kind" data-t="kind14">Praktiline töö</span><h3 data-t="k48">Seadmete parandamine</h3><p data-t="k49">Tegin korda lauaarvuti ja sülearvuti. Olen vahetanud arvuti osi, puhastanud arvuteid ja paigaldanud OS-e: Ubuntu ning Windows 7, 8, 10 ja 11.</p></article>
+        <article class="card work"><span class="kind" data-t="kind14">Praktiline töö</span><h3 data-t="k50">LAN-kaablid ja pistikupesad</h3><p data-t="k51">Teen võrgukaableid ise, ka varjestatud CAT7 kaablist, näiteks T568A skeemi järgi. Oskan ühendada ka pesa.</p></article>
+    </div></section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Rasmus Annuk, 2026 · <a href="mailto:rasmus.annuk@gmail.com">rasmus.annuk@gmail.com</a> · <a href="mailto:rasmus.annuk@rak.ee">rasmus.annuk@rak.ee</a></span>
+    <a href="#" data-t="totop">Tagasi üles</a>
+  </div>
+</footer>
+</body>
+</html>
